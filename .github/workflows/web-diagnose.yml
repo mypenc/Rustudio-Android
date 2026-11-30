@@ -39,7 +39,7 @@ jobs:
         env:
           URL: ${{ inputs.url || 'https://mypenc.github.io/Rustudio-Android/' }}
           SECS: ${{ inputs.secs || '150' }}
-          PLAY: ${{ inputs.play || '' }}
+          PLAY: ${{ inputs.play || '1' }}
         run: node run.js
       - name: Publish to ci-logs
         if: always()
